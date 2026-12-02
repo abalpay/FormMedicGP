@@ -1,0 +1,6 @@
+allowBuilds:
+  msw: set this to true or false
+  unrs-resolver: set this to true or false
+overrides:
+  body-parser@>=2 <2.4.0: 2.4.0
+  ws@>=8 <8.23.0: 8.23.0
